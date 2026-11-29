@@ -1,0 +1,8 @@
+/target
+.env
+/secrets/
+/uploads/
+/data/
+service-account.json
+*-service-account.json
+*.pem

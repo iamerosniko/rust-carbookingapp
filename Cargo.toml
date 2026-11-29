@@ -1,0 +1,21 @@
+[package]
+name = "car-booking"
+version = "0.1.0"
+edition = "2024"
+publish = false
+default-run = "car-booking"
+
+[[bin]]
+name = "print-car"
+path = "src/bin/print_car.rs"
+
+[dependencies]
+axum = { version = "0.8", features = ["form", "multipart"] }
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+jsonwebtoken = "9"
+lettre = { version = "0.11.24", default-features = false, features = ["smtp-transport", "tokio1-rustls-tls", "builder", "hostname"] }
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls", "charset", "http2"] }
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "net", "rt-multi-thread", "sync"] }
